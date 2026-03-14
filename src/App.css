@@ -1,0 +1,117 @@
+.container {
+  max-width: 400px;
+  background-color: #1a1b21;
+  color: white;
+}
+
+h1,
+p,
+ul,
+.btns {
+  margin: 0;
+  padding: 0 3rem;
+}
+
+.about-section > h1,
+.interests-section > h1 {
+  font-size: 1.3em;
+  padding-bottom: 0.5em;
+}
+
+/* Info */
+
+.info-section {
+  text-align: center;
+}
+
+.user-avatar {
+  max-width: 100%;
+}
+
+.info-section > h1 {
+  padding-top: 1em;
+  font-size: 1.7rem;
+}
+
+.role {
+  color: #f3bf99;
+  padding-top: 0.4em;
+  padding-bottom: 0.4em;
+}
+
+.site {
+  font-size: 0.75rem;
+}
+
+.btns {
+  display: flex;
+  padding-top: 1em;
+  padding-bottom: 2em;
+  align-items: center;
+}
+
+.btn {
+  padding: 0.3em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 115px;
+  height: 35px;
+  text-decoration: none;
+}
+
+.email-btn,
+.linkedin-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4em;
+}
+
+.email-icon,
+.linkedin-icon {
+  width: 25px;
+  height: 25px;
+}
+
+.email-btn {
+  color: black;
+  background-color: white;
+}
+
+.linkedin-btn {
+  color: white;
+  background-color: #5093e2;
+}
+
+.email-btn > span,
+.linkedin-btn > span {
+  margin: 0;
+  height: 25px;
+}
+
+/* About */
+
+.about-section > h1 {
+  font-size: 1.3em;
+}
+
+/* Interests */
+
+.interests-section > h1 {
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+}
+
+.interests-section > p {
+  padding-bottom: 2em;
+}
+
+/* Footer */
+
+ul {
+  display: flex;
+  padding: 1.3em 1em;
+  background-color: #161619;
+  list-style-type: none;
+}
